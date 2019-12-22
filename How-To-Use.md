@@ -1,3 +1,3 @@
 You may find the users manual in the link below
 
-https://docdro.id/iQCby0S
+[Users Manual Here!](https://docdro.id/iQCby0S)
