@@ -1,6 +1,6 @@
 # Download to try BibBuddy now!
 
-You may find the BiBuddy download link down below :
+You may find the BibBuddy download link down below :
 
 [Download Here!](https://drive.google.com/open?id=1cZn8Ha8bzsS1ZmTnm9Nu6sgGVaNdyvAN)
 
